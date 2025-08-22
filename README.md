@@ -1,0 +1,1 @@
+# Elite-trader-journal
